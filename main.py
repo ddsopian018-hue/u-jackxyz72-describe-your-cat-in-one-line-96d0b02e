@@ -10,6 +10,8 @@ shameless sleeping spot, so no other cat could wear it.
 import os
 import sys
 
+# The line works because the 3 a.m. bread-bin habit (corner off every slice)
+# is one cat's crime, not a generic trait, and the sink payoff lands the joke.
 ENTRY = (
     "Pickles, a ginger cat with one white sock, pries the bread bin open "
     "at 3 a.m., eats only the corner off every slice, then sleeps in the "
